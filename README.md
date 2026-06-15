@@ -53,3 +53,21 @@ Agentic AI
 
 Phase 5:
 Deployment
+
+## Architecture
+
+Document
+↓
+Extraction
+↓
+Chunking
+↓
+Embeddings
+↓
+FAISS
+↓
+Retrieval
+↓
+LLM
+↓
+Response
