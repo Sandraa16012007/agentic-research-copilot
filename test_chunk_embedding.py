@@ -1,9 +1,9 @@
 from backend.embeddings.embedding_model import get_embedding
 from backend.embeddings.embed_chunks import embed_chunks
 from backend.retrieval.retriever import retrieve_top_k
-from backend.chunking.chunking import chunk_pages  
 from backend.ingestion.process_document import process_document
 import json
+import numpy as np
 
 dbms_chunks = process_document("data/raw/sample_docs/DBMS_notes.pdf")
 java_chunks = process_document("data/raw/sample_docs/java_notes.pdf")
@@ -21,18 +21,16 @@ with open("data/processed/chunks.json", "w", encoding="utf-8") as file:
     json.dump(all_chunks, file, indent=4, ensure_ascii=False)   
 print("Chunks saved successfully")
 
-query = "What is a socket?"
-query_embedding = get_embedding(query)
+embeddings, chunk_texts, metadata = embed_chunks(all_chunks)
 
-embedded_chunks = embed_chunks(all_chunks);
-
-with open("data/processed/chunk_embeddings.json", "w", encoding="utf-8") as file:
-    json.dump(embedded_chunks, file, indent=4, ensure_ascii=False)
+np.save("data/processed/embeddings.npy", embeddings)
 print("Embeddings saved successfully")
 
-results = retrieve_top_k(query_embedding, embedded_chunks, k=5)
+with open("data/processed/chunk_texts.json","w",encoding="utf-8") as file:
+    json.dump(chunk_texts, file, indent=4, ensure_ascii=False)
+    print("Chunk texts saved successfully")
+    
+with open("data/processed/metadata.json","w",encoding="utf-8") as file:
+    json.dump(metadata, file, indent=4, ensure_ascii=False)
+    print("Metadata saved successfully")
 
-for result in results:
-    print(result["score"])
-    print(result["source_document"])
-    print(result["text"])

@@ -2,18 +2,19 @@ import numpy as np
 from backend.retrieval.similarity import cosine_similarity
 
 
-def retrieve_top_k(query_embedding, embedded_chunks, k=3):
+def retrieve_top_k(query_embedding, embeddings, chunk_texts, metadata, k=3):
     results = []
-    for chunk in embedded_chunks:
+    for i in embeddings:
         similarity = cosine_similarity(
             query_embedding,
-            np.array(chunk["embedding"])
+            embeddings[i]
         )
 
         results.append({
-            "chunk_id": chunk["chunk_id"],
-            "source_document": chunk["source_document"],
-            "text": chunk["text"],
+            "chunk_id": chunk_texts[i]["chunk_id"],
+            "text": chunk_texts[i]["text"],
+            "source_document": metadata[i]["source_document"],
+            "page_number": metadata[i]["page_number"],
             "score": similarity
         })
 
