@@ -30,3 +30,19 @@ Challenges:
 Questions:
 
 - How do OCR PDFs work?
+
+
+# Day 4
+
+Learned:
+
+- Embeddings convert text into vectors
+- Similar meaning creates similar vectors
+- Cosine similarity measures closeness
+- RAG retrieval depends on embedding quality
+
+Questions:
+
+- Why exactly 384 dimensions?
+- How are embeddings trained?
+
