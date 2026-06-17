@@ -1,0 +1,82 @@
+[
+    {
+        "question": "What is indexing?",
+        "expected_document": "DBMS_notes.pdf"
+    },
+    {
+        "question": "What is a B-tree?",
+        "expected_document": "DBMS_notes.pdf"
+    },
+    {
+        "question": "What is a socket?",
+        "expected_document": "java_notes.pdf"
+    },
+    {
+        "question": "What is ServerSocket?",
+        "expected_document": "java_notes.pdf"
+    },
+    {
+        "question": "What is SHA?",
+        "expected_document": "research_paper.pdf"
+    },
+    {
+        "question": "What is a hash function?",
+        "expected_document": "DBMS_notes.pdf"
+    },
+    {
+        "question": "What is a hash map?",
+        "expected_document": "java_notes.pdf"
+    },
+    {
+        "question": "What are generative adversarial networks?",
+        "expected_document": "research_paper.pdf"
+    },
+    {
+        "question": "What is XAI?",
+        "expected_document": "research_paper.pdf"
+    },
+    {
+        "question": "What is transfer learning?",
+        "expected_document": "research_paper.pdf"
+    },
+    {
+        "question": "What is a buffered stream?",
+        "expected_document": "java_notes.pdf"
+    },
+    {
+        "question": "What is an OODBMS?",
+        "expected_document": "DBMS_notes.pdf"
+    },
+    {
+        "question": "What is feature extraction?",
+        "expected_document": "research_paper.pdf"
+    },
+    {
+        "question": "What packages are used for input and output streams?",
+        "expected_document": "java_notes.pdf"
+    },
+    {
+        "question": "What are the ways in which retrieval is performed in databases?",
+        "expected_document": "DBMS_notes.pdf"
+    },
+    {
+        "question": "What is the difference between dense and sparse index?",
+        "expected_document": "DBMS_notes.pdf"
+    },
+    {
+        "question": "What is the difference between static and dynamic hashing?",
+        "expected_document": "DBMS_notes.pdf"
+    },
+    {
+        "question": "What is the difference between a hash table and a hash map?",
+        "expected_document": "java_notes.pdf"
+    },
+    {
+        "question": "How do deep learning models help in malware detection?",
+        "expected_document": "research_paper.pdf"
+    },
+    {
+        "question": "What is the difference between a socket and a ServerSocket?",
+        "expected_document": "java_notes.pdf"
+    }
+]
